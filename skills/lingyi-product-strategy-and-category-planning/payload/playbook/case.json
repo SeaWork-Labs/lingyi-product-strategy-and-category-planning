@@ -1,0 +1,46 @@
+{
+  "id": "product-strategy-category-planning-consumer-brand",
+  "title": "选品策略与品类规划·快消个护结构复盘专项",
+  "title_en": "Product Strategy & Category Planning · Consumer Personal Care Structure Review",
+  "subtitle": "五件套 + 加权评分卡，10 分钟定位「引流有余、利润支撑偏弱」的商品结构问题",
+  "subtitle_en": "Five-piece toolkit + weighted scorecard to pinpoint why traffic-driving SKUs outnumber profit SKUs",
+  "description": "一盘货卖什么、怎么搭、上哪个、汰哪个，靠经验拍最容易结构失衡——爆款缺位、长尾压库、毛利率分化大。最怕加新品加错方向，钱压成死库存。\n\n这个案例把一段真实业务描述（快消个护品牌、5 个 SKU 盘点、引流款占比过高、赠品长期负毛利）交给「选品策略与品类规划」技能，产出五件套：品类角色盘点表、选品评估矩阵、商品结构定位表、爆款选品评分卡（动销/毛利/搜索/竞争/供应链五维加权 1–5 分 + ABCD 评级）、上新与汰换节奏与复盘框架，并自动跑过结构完整性与脱敏自检。\n\n适合：品牌商品运营、品类运营、电商运营、私域商品运营。",
+  "description_en": "Deciding what to sell, how to structure it, what to launch and what to retire — gut-feel leads to structural imbalance: missing hero SKUs, long-tail overstock, divergent margins. The costly mistake is adding new products in the wrong direction and turning cash into dead stock.\n\nThis case feeds a real business brief (a consumer personal-care brand, 5-SKU inventory, over-weighted traffic SKUs, a long-standing negative-margin sample) into the Product Strategy & Category Planning skill. It produces a five-piece toolkit: category-role inventory, selection evaluation matrix, product-structure positioning, a weighted best-seller scorecard (sell-through / margin / search / competition / supply-chain, 1–5 with A–D grades), and a launch/retire rhythm with a review framework — and auto-runs a structure and desensitisation self-check.\n\nBest for: brand product operations, category operations, e-commerce operations, private-domain merchandise operations.",
+  "categories": ["business"],
+  "tags": ["选品", "品类规划", "商品结构", "爆款评分", "汰换"],
+  "tags_en": ["Product Selection", "Category Planning", "Product Structure", "Best-Seller Scoring", "SKU Retirement"],
+  "artifact_type": "md",
+  "external_url": "",
+  "cover_image": "cover.png",
+  "cover_mode": "landscape",
+  "scenario_cover": "",
+  "preview": "output.md",
+  "preview_en": "",
+  "prompt": "请帮某快消个护品牌盘一下商品结构，按「选品策略与品类规划」技能输出完整五件套报告。\n\n【品牌背景】\n- 某快消个护品牌，主营个人护理，目标人群 25-35 都市女性，渠道天猫+抖音+私域。\n- 本季目标：提升客单价结构、清理滞销。\n\n【商品盘点】（已脱敏）\n- A乳液：累计销量高、毛利率35%、库存充足、上架8月\n- B精华：销量中、毛利率50%、库存紧、上架3月\n- C面膜：销量低、毛利率60%、上架12月\n- D爽肤水：销量高但毛利率仅8%、上架10月\n- E赠品小样：销量高、毛利率负、上架15月\n\n【输出要求】\n1. 严格按技能五件套输出：一句话结论 → 品类角色盘点表 → 选品评估矩阵 → 商品结构定位表 → 爆款选品评分卡（含加权总分与ABCD评级）+ 上新与汰换节奏（含P0/P1/P2优先级）+ 复盘框架。\n2. 评分对照 selection-scorecard.md 的 1–5 锚点，默认权重动销0.25/毛利0.25/搜索0.2/竞争0.15/供应链0.15；缺数据维度按「就低不就高、必须标注」给中位3分并标注。\n3. 商品结构定位表用引流/利润/形象/防守(狙击)/活动款五角色，对照目标占比找差距。\n4. 上新与汰换节奏用动销率+周转率双指标判滞销，遵循「一进一出」原则；事项≥4个时必须对次要项显式降级到P1/P2。\n5. 全程脱敏，不出现真实品牌名/客户名/项目名/密钥/内部路径。",
+  "prompt_en": "Review the product structure for a consumer personal-care brand and output the complete five-piece report following the Product Strategy & Category Planning skill.\n\n[Brand context]\n- A consumer personal-care brand, main business personal care, target audience urban women 25-35, channels Tmall + Douyin + private domain.\n- This season's goal: lift AOV mix and clear slow-movers.\n\n[Product inventory] (desensitised)\n- A lotion: high cumulative sales, 35% margin, ample stock, listed 8 months\n- B essence: mid sales, 50% margin, tight stock, listed 3 months\n- C mask: low sales, 60% margin, listed 12 months\n- D toner: high sales but only 8% margin, listed 10 months\n- E sample: high sales, negative margin, listed 15 months\n\n[Output requirements]\n1. Output strictly in five pieces: one-line conclusion -> category-role inventory -> selection evaluation matrix -> product-structure positioning -> best-seller scorecard (weighted total + A-D grade) + launch/retire rhythm (with P0/P1/P2 priorities) + review framework.\n2. Score 1-5 against selection-scorecard.md anchors; default weights sell-through 0.25 / margin 0.25 / search 0.2 / competition 0.15 / supply-chain 0.15; for missing-data dimensions score mid 3 and mark it per 'low-not-high, must annotate'.\n3. Product-structure positioning uses the five roles traffic/profit/image/defense(sniper)/activity, compared against target shares to find gaps.\n4. Launch/retire rhythm uses sell-through + turnover dual indicators to flag slow-movers, following the 'one-in-one-out' principle; when items >= 4, explicitly downgrade minor items to P1/P2.\n5. Stay fully desensitised: no real brand / client / project names, secrets, or internal paths.",
+  "skills": [
+    {
+      "id": "product-strategy-and-category-planning",
+      "name": "选品策略与品类规划",
+      "description": "基于品牌定位、人群需求与商品盘点，输出选品优先级与品类结构化规划五件套"
+    }
+  ],
+  "experts": [],
+  "mcps": [],
+  "creator": {
+    "name": "SeaWork 官方",
+    "avatar": "",
+    "badge": "official"
+  },
+  "sort_order": 100,
+  "is_featured": false,
+  "featured_order": 0,
+  "quality_score": 95,
+  "source": "official",
+  "scenario": "",
+  "scenario_use": "",
+  "task_mode": "",
+  "usage_count": 0,
+  "created_at": "2026-08-10T14:00:00Z",
+  "updated_at": "2026-08-10T14:10:00Z"
+}
